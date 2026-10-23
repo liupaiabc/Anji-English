@@ -6,7 +6,7 @@ Anji English is a collection of beginner-friendly English learning materials and
 
 - [Sentence Patterns](grammar/sentence-patterns.md): Common ways to build simple English sentences.
 - [Clauses](grammar/clauses.md): Attributive clauses with **who**, **that**, and **where**, plus opinion clauses after **think/thinks**.
-- [Tenses](grammar/tenses.md): The simple present, present continuous, and simple past tenses.
+- [Tenses](grammar/tenses.md): The simple present, present continuous, and simple past tenses, plus future forms with **will** and **be going to**.
 - [Comparing with Adjectives](grammar/adjectives.md): Comparative and superlative forms, including spelling changes and **good → better → the best**.
 - [Topics](topics/topics.md): Topic names for beginner speaking and writing practice.
 - Vocabulary: Preferred words for examples and generated practice in [Words 1](vocab/words-1.txt) and [Words 2](vocab/words-2.txt).
@@ -28,6 +28,7 @@ You can add restrictions to a request when needed:
 ```text
 $sentence-pattern-practice pattern 8 using the past tense
 $topic-practice Food using only the simple present tense
+$topic-practice Holidays using the future tense
 $topic-practice Telephone Calls as a dialog
 $learn-a-word cool
 $repo-consistency-audit check the repository after a file rename

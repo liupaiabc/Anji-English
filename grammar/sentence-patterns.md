@@ -11,6 +11,7 @@ A sentence starts with a capital letter and ends with a punctuation mark such as
 - **Other useful sentence structures:** Patterns 11–13
 - **Questions:** Patterns 14–17
 - **Infinitive structures:** Patterns 18–19
+- **Future sentences:** Patterns 20–21
 
 ## Basic Sentences
 
@@ -279,6 +280,16 @@ Use words such as **what**, **who**, **where**, **when**, **why**, and **how** t
 - What can you see?
 - Where can we play?
 
+**With will:** `question word + will + noun/pronoun + base verb + ...?`
+
+- What will you do tomorrow?
+- Where will they play?
+
+**With be going to:** `question word + am/is/are + noun/pronoun + going to + base verb + ...?`
+
+- What are you going to eat?
+- Where is she going to play?
+
 ## Infinitive Structures
 
 ### 18. It is a certain way for someone to do something
@@ -308,11 +319,69 @@ Use **to + verb** after a thing to explain what someone can or should do with it
 
 Use the base form of the verb after **to**: `food to eat`, not `food to eating`.
 
+## Future Sentences
+
+### 20. Someone or something **will** do something
+
+**Pattern:** `noun/pronoun + will + base verb`
+
+Use **will** for a decision made now, an offer, a promise, or a prediction about the future.
+
+- I will help you with your homework.
+- She will enjoy this story.
+- We will be careful.
+- The flowers will grow.
+
+Use **will** with every subject. Keep the next verb in its base form: `She will read`, not `She will reads` or `She will to read`.
+
+**Negative pattern:** `noun/pronoun + will not + base verb`
+
+- I will not be late.
+- They won't forget your birthday.
+
+**Will not** can become **won't**.
+
+**Question pattern:** `Will + noun/pronoun + base verb + ...?`
+
+- Will you help me?
+- Will he be at home tomorrow?
+
+Short answers: **Yes, I will. / No, I won't.**
+
+### 21. Someone or something **is going to** do something
+
+**Pattern:** `noun/pronoun + am/is/are + going to + base verb`
+
+Use **be going to** for a plan decided before now or a prediction based on something we can see now.
+
+- I am going to read a book tonight.
+- She is going to visit her grandma tomorrow.
+- We are going to play football after school.
+- Look at those dark clouds! It is going to rain.
+
+Use **am** with **I**, **is** with **he/she/it** or one person or thing, and **are** with **you/we/they** or plural subjects. Keep the base verb after **going to**: `He is going to play`, not `He going to play` or `He is going to plays`.
+
+**Negative pattern:** `noun/pronoun + am/is/are + not + going to + base verb`
+
+- I am not going to swim today.
+- They are not going to play outside tonight.
+
+**Question pattern:** `Am/Is/Are + noun/pronoun + going to + base verb + ...?`
+
+- Are you going to read tonight?
+- Is she going to visit the zoo?
+
+Short answers: **Yes, I am. / No, I am not.** and **Yes, she is. / No, she is not.**
+
+See [Future Tense](tenses.md#4-future-tense) for more examples and a comparison of **will** and **be going to**.
+
 ## Quick Practice
 
 Complete each sentence.
 
 1. She ___ my friend. (`is` / `are`)
 2. I can ___. (`swim` / `swims`)
+3. He will ___ us tomorrow. (`help` / `helps`)
+4. We ___ going to play football. (`is` / `are`)
 
-**Answers:** 1. is; 2. swim.
+**Answers:** 1. is; 2. swim; 3. help; 4. are.
